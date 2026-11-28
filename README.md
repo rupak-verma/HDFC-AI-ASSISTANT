@@ -5,9 +5,8 @@ An AI-powered banking portal that combines a **fine-tuned language model**, **re
 > **Academic demonstration project.** It uses sample data and demonstration-labelled knowledge. It is not affiliated with HDFC Bank and must not be used for real financial decisions or real customer banking activity.
 
 ![Home Page](screenshots/home-page.png)
+<img width="1917" height="912" alt="Screenshot 2026-11-28 170029" src="https://github.com/user-attachments/assets/bc9abd59-20dd-4e4f-b0b6-c8f21cfb6687" />
 
-> 📸 **TODO – screenshot `home-page.png`**
-> Capture the landing page of the running app (logged out), full browser width, no browser bookmarks bar visible. Save as `screenshots/home-page.png`.
 
 ---
 
