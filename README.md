@@ -1,6 +1,7 @@
 # HDFC AI Assistant
 
 An AI-powered banking portal that combines a **fine-tuned language model**, **retrieval-augmented generation (RAG)** and **authenticated database queries** to handle banking conversations and customer self-service workflows in one chat interface.
+**Demonstration Video:** https://drive.google.com/file/d/1i9ijbey3FCtWDa2fDp7qdtcqe9lU6zd6/view?usp=sharing
 
 > **Academic demonstration project.** It uses sample data and demonstration-labelled knowledge. It is not affiliated with HDFC Bank and must not be used for real financial decisions or real customer banking activity.
 
